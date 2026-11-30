@@ -19,7 +19,7 @@ Usage: Scripts/package-app.sh [--dry-run] [-v|--verbose]
 
 BLEScanner version 0.0.1 (2026-11-20)
 Copyright (c) 2026 Johannes Overmann. BSL-1.0.
-https://github.com/jovermann/tblescanner
+https://github.com/jovermann/blescanner
 EOF
             exit 0
             ;;
